@@ -1,0 +1,24 @@
+# Build and IDE output
+/.build/
+/artifacts/
+/bin/
+/obj/
+/dist/
+/.vs/
+*.user
+*.suo
+*.pdb
+*.exe
+*.dll
+*.zip
+
+# Local exports, captures, and credentials
+*.json
+*.mht
+*.mhtml
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key

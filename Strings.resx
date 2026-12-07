@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="Title" xml:space="preserve"><value>Huorong Network Block Rules</value></data>
+  <data name="Introduction" xml:space="preserve"><value>Add programs to block, then export JSON for import into Huorong.</value></data>
+  <data name="DropHint" xml:space="preserve"><value>Drag .exe files into this window</value></data>
+  <data name="DropActive" xml:space="preserve"><value>Release to add .exe files</value></data>
+  <data name="Choose" xml:space="preserve"><value>Choose EXE files</value></data>
+  <data name="Remove" xml:space="preserve"><value>Remove selected</value></data>
+  <data name="Clear" xml:space="preserve"><value>Clear</value></data>
+  <data name="Empty" xml:space="preserve"><value>No programs added yet</value></data>
+  <data name="ListName" xml:space="preserve"><value>Program list</value></data>
+  <data name="Count" xml:space="preserve"><value>Program list · {0}</value></data>
+  <data name="InitialStatus" xml:space="preserve"><value>You can select or drop multiple files at once.</value></data>
+  <data name="Export" xml:space="preserve"><value>Export JSON</value></data>
+  <data name="OpenTitle" xml:space="preserve"><value>Choose programs to block</value></data>
+  <data name="ExeFilter" xml:space="preserve"><value>Windows executables</value></data>
+  <data name="OpenError" xml:space="preserve"><value>Could not choose files: {0}</value></data>
+  <data name="DropError" xml:space="preserve"><value>Could not read dropped files: {0}</value></data>
+  <data name="Added" xml:space="preserve"><value>Files added: {0}.</value></data>
+  <data name="Duplicates" xml:space="preserve"><value>Duplicates skipped: {0}.</value></data>
+  <data name="Invalid" xml:space="preserve"><value>Invalid items skipped: {0}.</value></data>
+  <data name="DropLocal" xml:space="preserve"><value>Drop local .exe files here.</value></data>
+  <data name="Removed" xml:space="preserve"><value>Files removed: {0}.</value></data>
+  <data name="Cleared" xml:space="preserve"><value>Program list cleared.</value></data>
+  <data name="SaveTitle" xml:space="preserve"><value>Save Huorong network block rules</value></data>
+  <data name="JsonFilter" xml:space="preserve"><value>JSON rule files</value></data>
+  <data name="RequireJson" xml:space="preserve"><value>Save the rules with the .json file extension.</value></data>
+  <data name="Exported" xml:space="preserve"><value>Rules exported: {0}. Saved to {1}</value></data>
+  <data name="ExportError" xml:space="preserve"><value>Export failed: {0}</value></data>
+</root>
